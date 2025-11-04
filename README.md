@@ -66,7 +66,7 @@ TicTacToe.java
 
 This single file contains the full implementation.
 
-Shahd Abulaila
+Author: Shahd Abulaila
 
 Developed in Visual Studio Code
 Language: Java
