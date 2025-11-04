@@ -1,18 +1,72 @@
-## Getting Started
+How the Game Works
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+The board is displayed before every turn
 
-## Folder Structure
+Player X always goes first
 
-The workspace contains two folders by default, where:
+Each player enters:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Row number (0–2)
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+Column number (0–2)
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+If a player tries to play in a spot that is already taken or out of bounds, they must try again
 
-## Dependency Management
+The game checks for:
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+  Horizontal wins
+
+  Vertical wins
+
+  Diagonal wins
+
+  A tie when the board is full
+
+How to Run in VS Code
+
+  Open the file: TicTacToe.java
+
+  Make sure Java extensions are installed
+
+  Click Run Java at the top OR use:
+
+  javac TicTacToe.java
+  java TicTacToe
+
+
+The game will start directly in the terminal.
+
+Java Concepts Used
+
+This project demonstrates:
+
+  2D arrays for the board
+
+  Loops for game repetition
+
+  Conditional statements for moves and results
+
+  Method organization for clean structure
+
+  User input with Scanner
+  
+  Player switching logic (X ↔ O)
+
+Features
+Feature	Description
+Turn-based play	Alternates between X and O
+Input validation	Prevents invalid board selections
+Win detection	Checks rows, columns, and diagonals
+Tie detection	Ends game when board is full
+Console UI	Prints board after each move
+
+File Structure
+TicTacToe.java
+
+
+This single file contains the full implementation.
+
+Shahd Abulaila
+
+Developed in Visual Studio Code
+Language: Java
